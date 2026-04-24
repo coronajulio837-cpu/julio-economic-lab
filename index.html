@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Julio Economic Lab · Análisis Económico</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --bg: #ffffff;
+      --bg-secondary: #f7f6f3;
+      --text: #1a1a18;
+      --text-secondary: #5a5a56;
+      --text-tertiary: #9a9a94;
+      --border: rgba(26,26,24,0.12);
+      --border-strong: rgba(26,26,24,0.25);
+      --blue-bg: #E6F1FB;
+      --blue-text: #0C447C;
+      --green-bg: #E1F5EE;
+      --green-text: #0F6E56;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #1a1a18;
+        --bg-secondary: #222220;
+        --text: #f0efe8;
+        --text-secondary: #a0a09a;
+        --text-tertiary: #606058;
+        --border: rgba(240,239,232,0.1);
+        --border-strong: rgba(240,239,232,0.2);
+        --blue-bg: #042C53;
+        --blue-text: #B5D4F4;
+        --green-bg: #04342C;
+        --green-text: #9FE1CB;
+      }
+    }
+
+    body {
+      font-family: 'DM Sans', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 2rem 5rem;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 2rem 0 3rem;
+      border-bottom: 0.5px solid var(--border);
+    }
+
+    .nav-name {
+      font-family: 'Playfair Display', serif;
+      font-size: 18px;
+      font-weight: 500;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      color: var(--text-secondary);
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 4rem 0 3.5rem;
+    }
+
+    .hero-tag {
+      font-size: 11px;
+      letter-spacing: 2px;
+      color: var(--text-tertiary);
+      text-transform: uppercase;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 46px;
+      font-weight: 400;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--text-secondary);
+    }
+
+    .hero-bio {
+      font-size: 15px;
+      color: var(--text-secondary);
+      max-width: 520px;
+      margin-bottom: 2rem;
+    }
+
+    .btn-primary, .btn-secondary {
+      font-size: 13px;
+      padding: 10px 20px;
+      border-radius: 4px;
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: var(--text);
+      color: var(--bg);
+      border: 1px solid var(--border-strong);
+    }
+
+    .btn-secondary {
+      border: 1px solid var(--border-strong);
+      color: var(--text);
+    }
+
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1px;
+      border: 1px solid var(--border);
+      margin: 3rem 0;
+      border-radius: 8px;
+      overflow: hidden;
+    }
+
+    .stat {
+      background: var(--bg);
+      padding: 1.5rem;
+    }
+
+    .stat-num {
+      font-family: 'Playfair Display', serif;
+      font-size: 28px;
+    }
+
+    .stat-label {
+      font-size: 12px;
+      color: var(--text-tertiary);
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text-tertiary);
+      display: flex;
+      justify-content: space-between;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <nav>
+      <span class="nav-name">Julio Barrios Corona</span>
+      <div class="nav-links">
+        <a href="#analisis">análisis</a>
+        <a href="#sobre-mi">sobre mí</a>
+        <a href="#contacto">contacto</a>
+      </div>
+    </nav>
+
+    <section class="hero" id="sobre-mi">
+      <p class="hero-tag">Julio Economic Lab · Micro & Macro</p>
+      <h1>Análisis económico<br>con <em>rigor</em> y claridad</h1>
+      <p class="hero-bio">
+        Estudiante con interés en economía aplicada, centrado en inflación, deuda pública y política económica. Este espacio recoge análisis basados en datos y teoría económica.
+      </p>
+
+      <div>
+        <a href="#analisis" class="btn-primary">Ver análisis</a>
+        <a href="#contacto" class="btn-secondary">Contacto</a>
+      </div>
+    </section>
+
+    <div class="stats-row">
+      <div class="stat">
+        <div class="stat-num">Proyectos</div>
+        <div class="stat-label">en desarrollo</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">Micro & Macro</div>
+        <div class="stat-label">enfoque</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">2026</div>
+        <div class="stat-label">inicio</div>
+      </div>
+    </div>
+
+    <section id="analisis">
+      <h2>Análisis</h2>
+      <p style="color: var(--text-secondary); margin-top: 1rem;">
+        Próximamente se publicarán análisis sobre economía aplicada.
+      </p>
+    </section>
+
+    <footer id="contacto">
+      <span>Julio Economic Lab</span>
+      <span>Granada · 2026</span>
+    </footer>
+
+  </div>
+
+</body>
+</html>
